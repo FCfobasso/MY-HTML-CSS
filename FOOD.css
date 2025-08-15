@@ -1,0 +1,207 @@
+
+    body{background-color: white;}
+    #start,.yes
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+    .lean
+    {
+    margin:10px;
+    padding-left: 10px;
+    color: rgb(39, 192, 25);
+    }
+    #frist,.code1,#forth,#fifth,#six
+    {   border: 2px solid #646262;
+        background-color: #d5e4d9;
+        display: flex;
+        flex-direction: row;
+    }
+    #true,.code2
+    {
+    margin: 10px;
+        padding: 10px;
+    } 
+    h1,header,.rep,h4
+    {font-weight: bold;}
+    p
+    { font-family: sans-serif;
+        color: rgb(56, 218, 41);
+    font-size: small;
+    }
+    #img1{padding: 10px;}
+    #fou
+    {
+        margin-right:200px ;
+        border-top:2px solid #000;
+    }
+    header,#fifth,#forth,#thrid{margin-top: 70px;}
+    em,strong
+    {text-shadow: 1px 1px;}
+    em{    
+        font-size: medium;
+        text-transform: capitalize;
+    }
+    .loock
+    {
+        padding: 5px;
+        border-top-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        color: white;
+        background-color: green;
+    }
+    .loock:hover
+    {
+        border:2px solid #fff;
+    color:rgb(240, 180, 180) ;
+    }
+    header,.cool,.rep,.root,h4{text-align: center;}
+    .code2{width: 60%;}
+    .code3{width: 40%;}
+    .code1
+    {
+        width: 100%;
+        margin-top: 30px;
+        background-color: none;
+    }
+    .code3
+    {transform: translate(100px, 35px);}
+    h2,h4,.rep{color: green;}
+    .img2
+    {
+    border-radius:2px solid #000 ;
+    }
+    .what
+    {
+        border-top:2px solid #000;
+        border-left:2px solid #000;
+        width: 100px;
+        height: 85px;
+        transform: translate(170px, -50px);
+        margin-top:70px ;
+    }
+    #thrid{margin-bottom: 10px;}
+    #forth
+    {
+    border-color:rgb(233, 227, 227) ;
+    height: 300px;  
+    }
+    .rip
+    { 
+    align-self: center;
+    border:2px solid #000; 
+    height: 250px;
+    width: 200px;
+    margin: 110px;
+    }
+    strong{line-height: 40px;
+        color: rgb(39, 192, 25);}
+    .root
+    {   background-color: #ccc;
+        border-top: 2px solid #000;
+        padding-top:20px ;
+    }
+    .rep
+    {
+        height: 70px;
+        color: #fff;
+        background-color: green;;
+    }
+    h4,.rep{font-size: x-large;}
+    #youyou,#youme{width: 50%;}
+    #flo,#luc,#dic
+    {
+        33%
+     height: 200px;
+    }
+    #flo{padding: 20px;}
+@media(max-width:650px)
+{
+	body
+	{background-color:rgb(49, 71, 40);}
+    #frist,.code1,#forth,#fifth,#six
+    {   display: flex;
+        flex-direction: column;
+        align-content: center;
+    }
+    #fifth,#six{padding-bottom: 20px;}
+    #img1,#are{width: 450px;}
+    #are{margin-left: 6px;}
+    #start{display: none;}
+    .img2{transform: translate(90px, -150px);}
+    #forth{height: 1480px;}
+    #youme,.code2
+    {  margin-left: 20px;
+        width: 70%;
+    }
+}
+@media(min-width:650px)
+{
+	body
+	{background-color:rgb(69, 112, 72);}
+    #frist,.code1,#forth,#fifth,#img1,#are,#six
+     {display: flex;}
+     #frist,.code1,#forth,#fifth,#six
+        {
+         flex-direction: column;
+         align-content: center;
+        }
+        #are{margin-left: 6px;}
+        #start{display: none;}
+        .img2{transform: translate(90px, -150px);}
+        #forth
+        {   
+           height: 1000px; 
+           display: grid;
+           grid-template-columns: 1fr 1fr;
+           grid-row: 1fr 1fr;
+           justify-content: center;
+        }
+        #youme,.code2
+        {  margin-left: 20px;
+            width: 70%;
+        }
+        #fifth{ padding-bottom: 10px;}
+        #six
+        {
+            grid-template-columns: 1fr 1fr;
+            grid-row: 1fr 1fr;  
+        }
+  #img1,#are
+  {width: 450px; }
+   #img1,#are,#six
+    {justify-content: center;}
+     #six{height: 900px;}
+    #luc{margin-left: 30px;}
+    #dic{margin-left: 100px;}
+
+}  
+@media(min-width:1100px)
+{  
+    body{background-color: rgb(33, 124, 117)}
+  #frist,.code1,#fifth,#start,.yes
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+  #true,.code2{width: 50%;}
+   .code3{transform: translate(0px, 190px);}
+   #forth{height: 500px;}
+  #forth,#end
+  { 
+    display: grid;
+  }
+  .code1{height: 300px;}
+   #six{height: 450px;
+        }
+  #forth,#six{ display: grid;
+         justify-content: center;
+         grid-template-columns: 1fr 1fr 1fr;
+        }
+  #forth{ display: grid;
+     grid-template-rows: 1fr;
+   }
+        
+}
